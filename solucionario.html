@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Examen y Solucionario - Álgebra 1º Bachillerato (LOMLOE Galicia)</title>
+    
+    <script>
+        window.MathJax = {
+            tex: {
+                inlineMath: [['$', '$'], ['\\(', '\\)']],
+                displayMath: [['$$', '$$'], ['\\[', '\\]']]
+            },
+            svg: { fontCache: 'global' }
+        };
+    </script>
+    <script type="text/javascript" id="MathJax-script" async
+        src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js">
+    </script>
+
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            max-width: 950px;
+            margin: 0 auto;
+            padding: 30px;
+            background-color: #f4f7f6;
+        }
+        h1 { color: #2c3e50; border-bottom: 2px solid #3498db; padding-bottom: 10px; }
+        h2 { color: #2980b9; margin-top: 30px; border-bottom: 1px solid #ddd; padding-bottom: 5px;}
+        
+        .tarea-container {
+            background: white;
+            padding: 20px;
+            margin-bottom: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+        }
+
+        /* Estilos para la Rúbrica */
+        .rubrica-container {
+            background: #fff3e0;
+            border-left: 5px solid #e67e22;
+            padding: 20px;
+            margin-bottom: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+        }
+        .rubrica-container h3 { color: #d35400; margin-top: 0; }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+            background-color: white;
+        }
+        th, td {
+            border: 1px solid #ddd;
+            padding: 10px;
+            text-align: left;
+            font-size: 0.9em;
+        }
+        th { background-color: #f8c471; color: #2c3e50; }
+        .escala { text-align: center; font-weight: bold; width: 60px; }
+
+        /* Estilos para los desplegables (details/summary) */
+        details { margin-bottom: 15px; border-radius: 5px; overflow: hidden; }
+        summary {
+            font-weight: bold; padding: 12px 15px; cursor: pointer; outline: none;
+            transition: background-color 0.2s; text-transform: uppercase; font-size: 0.9em; letter-spacing: 0.5px;
+        }
+
+        /* Enunciado Desplegable */
+        details.enunciado { border-left: 5px solid #bdc3c7; background: #f8f9fa; }
+        details.enunciado summary { background-color: #ecf0f1; color: #34495e; }
+        details.enunciado summary:hover { background-color: #e2e6e8; }
+        
+        /* Solución Desplegable */
+        details.solucion { border-left: 5px solid #1abc9c; background: #e8f6f3; }
+        details.solucion summary { background-color: #d1f2eb; color: #117a65; }
+        details.solucion summary:hover { background-color: #c0ebe1; }
+
+        .contenido-desplegable { padding: 15px; }
+        .grafica { text-align: center; margin: 20px 0; }
+        .grafica img { max-width: 100%; height: auto; border: 1px solid #ddd; border-radius: 5px; }
+        .resaltado { color: #c0392b; font-weight: bold; }
+        .paso { margin-bottom: 15px; }
+    </style>
+</head>
+<body>
+
+    <h1>Evaluación y Solucionario: Sistemas e Inecuaciones</h1>
+    <p><strong>Materia:</strong> Matemáticas (Ciencias Aplicadas) | <strong>Nivel:</strong> 1º Bachillerato</p>
+
+    <div class="rubrica-container">
+        <h3>📊 Rúbrica de Autoevaluación LOMLOE</h3>
+        <p>Antes de revisar las soluciones a fondo, valora tu propio trabajo. Puntúa del <strong>1 al 4</strong> cada destreza, siendo 1 "Aún no lo consigo" y 4 "Lo domino completamente y lo justifico".</p>
+        <table>
+            <thead>
+                <tr>
+                    <th>Competencia Evaluada (Destreza Matemática)</th>
+                    <th class="escala">1</th>
+                    <th class="escala">2</th>
+                    <th class="escala">3</th>
+                    <th class="escala">4</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><strong>Modelización:</strong> Soy capaz de leer un problema real, definir las incógnitas y plantear el sistema de ecuaciones o inecuaciones correcto.</td>
+                    <td class="escala"></td><td class="escala"></td><td class="escala"></td><td class="escala"></td>
+                </tr>
+                <tr>
+                    <td><strong>Resolución Algebraica:</strong> Aplico el método de Gauss de forma ordenada, calculando sin errores en las operaciones con signos y fracciones.</td>
+                    <td class="escala"></td><td class="escala"></td><td class="escala"></td><td class="escala"></td>
+                </tr>
+                <tr>
+                    <td><strong>Representación Gráfica:</strong> Dibujo ejes, rectas y sombreo la región factible correctamente, identificando sus vértices.</td>
+                    <td class="escala"></td><td class="escala"></td><td class="escala"></td><td class="escala"></td>
+                </tr>
+                <tr>
+                    <td><strong>Interpretación y Comprobación:</strong> Entiendo qué significa la solución (SCD, viabilidad de propuestas) y sé comprobar analíticamente si una respuesta es válida.</td>
+                    <td class="escala"></td><td class="escala"></td><td class="escala"></td><td class="escala"></td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <div class="tarea-container">
+        <h2>Tarea 1: Método de Gauss</h2>
+        
+        <details class="enunciado" open>
+            <summary>📖 Ver Enunciado Completo</summary>
+            <div class="contenido-desplegable">
+                <p>Dadas las siguientes ecuaciones que modelizan el comportamiento de tres variables $(x, y, z)$ en un experimento de laboratorio:</p>
+                $$\begin{cases} x + y + z = 6 \\ x - y + 2z = 5 \\ 2x + y - z = 1 \end{cases}$$
+                <p>a) Resuelve el sistema utilizando el Método de Gauss, mostrando claramente las transformaciones por filas que realizas.</p>
+                <p>b) Clasifica el sistema según el número de soluciones (razona tu respuesta geométricamente, indicando qué representan estas tres ecuaciones en el espacio).</p>
+            </div>
+        </details>
+
+        <details class="solucion">
+            <summary>✅ Ver Solución Paso a Paso</summary>
+            <div class="contenido-desplegable">
+                <div class="paso">
+                    <p><strong>a) Resolución por Gauss:</strong></p>
+                    <p>Matriz ampliada y transformaciones ($F_2 \to F_2 - F_1$ y $F_3 \to F_3 - 2F_1$):</p>
+                    $$ \begin{pmatrix} 1 & 1 & 1 & | & 6 \\ 1 & -1 & 2 & | & 5 \\ 2 & 1 & -1 & | & 1 \end{pmatrix} \rightarrow \begin{pmatrix} 1 & 1 & 1 & | & 6 \\ 0 & -2 & 1 & | & -1 \\ 0 & -1 & -3 & | & -11 \end{pmatrix} $$
+                    <p>Hacemos cero en la segunda columna ($F_3 \to 2F_3 - F_2$):</p>
+                    $$ \begin{pmatrix} 1 & 1 & 1 & | & 6 \\ 0 & -2 & 1 & | & -1 \\ 0 & 0 & -7 & | & -21 \end{pmatrix} $$
+                    <p>Despejando desde la última ecuación:</p>
+                    <ul>
+                        <li>$-7z = -21 \Rightarrow \mathbf{z=3}$</li>
+                        <li>$-2y + 3 = -1 \Rightarrow -2y = -4 \Rightarrow \mathbf{y=2}$</li>
+                        <li>$x + 2 + 3 = 6 \Rightarrow \mathbf{x=1}$</li>
+                    </ul>
+                </div>
+                <div class="paso">
+                    <p><strong>b) Clasificación:</strong></p>
+                    <p>Es un <strong>Sistema Compatible Determinado (SCD)</strong> ya que tiene una solución única. Geométricamente, cada ecuación representa un plano en el espacio; el resultado indica que los tres planos se cortan en un único punto común $P(1, 2, 3)$.</p>
+                </div>
+            </div>
+        </details>
+    </div>
+
+    <div class="tarea-container">
+        <h2>Tarea 2: Modelización y resolución (Conservera Rías Baixas)</h2>
+        
+        <details class="enunciado" open>
+            <summary>📖 Ver Enunciado Completo</summary>
+            <div class="contenido-desplegable">
+                <p>Una empresa conservera de las Rías Baixas comercializa tres tipos de lotes de marisco gallego para la campaña de Navidad: <em>Estándar</em>, <em>Extra</em> y <em>Gourmet</em>.</p>
+                <ul>
+                    <li>El lote <strong>Estándar</strong> contiene 1 lata de mejillones, 2 latas de berberechos y 1 de sardinillas.</li>
+                    <li>El lote <strong>Extra</strong> contiene 2 latas de mejillones, 1 de berberechos y 1 de sardinillas.</li>
+                    <li>El lote <strong>Gourmet</strong> contiene 1 lata de mejillones, 1 de berberechos y 2 de sardinillas.</li>
+                </ul>
+                <p>Tras revisar el inventario diario de la fábrica, se constata que se han utilizado exactamente 400 latas de mejillones, 400 latas de berberechos y 400 latas de sardinillas en el empaquetado de estos lotes.</p>
+                <p>a) Define claramente las incógnitas y plantea el sistema de ecuaciones lineales que modeliza esta situación.</p>
+                <p>b) Utiliza el método de Gauss para determinar cuántos lotes de cada tipo se han elaborado hoy. Redacta la conclusión final en el contexto del problema.</p>
+            </div>
+        </details>
+
+        <details class="solucion">
+            <summary>✅ Ver Solución Paso a Paso</summary>
+            <div class="contenido-desplegable">
+                <div class="paso">
+                    <p><strong>a) Planteamiento:</strong></p>
+                    <p>$x$: Lotes Estándar | $y$: Lotes Extra | $z$: Lotes Gourmet</p>
+                    $$ \begin{cases} x + 2y + z = 400 \quad \text{(Mejillones)} \\ 2x + y + z = 400 \quad \text{(Berberechos)} \\ x + y + 2z = 400 \quad \text{(Sardinillas)} \end{cases} $$
+                </div>
+                <div class="paso">
+                    <p><strong>b) Resolución mediante Gauss:</strong></p>
+                    $$ \begin{pmatrix} 1 & 2 & 1 & | & 400 \\ 2 & 1 & 1 & | & 400 \\ 1 & 1 & 2 & | & 400 \end{pmatrix} \xrightarrow[F_3 - F_1]{F_2 - 2F_1} \begin{pmatrix} 1 & 2 & 1 & | & 400 \\ 0 & -3 & -1 & | & -400 \\ 0 & -1 & 1 & | & 0 \end{pmatrix} \xrightarrow{3F_3 - F_2} \begin{pmatrix} 1 & 2 & 1 & | & 400 \\ 0 & -3 & -1 & | & -400 \\ 0 & 0 & 4 & | & 400 \end{pmatrix} $$
+                    <p>Resolviendo el sistema triangular:</p>
+                    <ul>
+                        <li>$4z = 400 \Rightarrow \mathbf{z=100}$</li>
+                        <li>$-3y - 100 = -400 \Rightarrow -3y = -300 \Rightarrow \mathbf{y=100}$</li>
+                        <li>$x + 200 + 100 = 400 \Rightarrow \mathbf{x=100}$</li>
+                    </ul>
+                    <p><strong>Conclusión:</strong> La fábrica ha elaborado <span class="resaltado">100 lotes Estándar, 100 Extra y 100 Gourmet</span>.</p>
+                </div>
+            </div>
+        </details>
+    </div>
+
+    <div class="tarea-container">
+        <h2>Tarea 3: Resolución gráfica de Inecuaciones</h2>
+        
+        <details class="enunciado" open>
+            <summary>📖 Ver Enunciado Completo</summary>
+            <div class="contenido-desplegable">
+                <p>Se propone el siguiente sistema de inecuaciones lineales con dos incógnitas:</p>
+                $$\begin{cases} 2x + y \le 8 \\ x + y \le 5 \\ x \ge 0 \\ y \ge 0 \end{cases}$$
+                <p>a) Representa gráficamente la región factible (conjunto de soluciones) en el plano cartesiano. Sombrea claramente el área solución.</p>
+                <p>b) Calcula las coordenadas exactas de los vértices que delimitan dicha región.</p>
+            </div>
+        </details>
+
+        <details class="solucion">
+            <summary>✅ Ver Solución Paso a Paso</summary>
+            <div class="contenido-desplegable">
+                <p><strong>a) Representación gráfica:</strong></p>
+                <div class="grafica">
+                    <img src="region_factible.png" alt="Gráfica de la Región Factible">
+                </div>
+                <p><strong>b) Cálculo de los vértices:</strong></p>
+                <ul>
+                    <li>$V_1(0, 0)$: Origen de coordenadas.</li>
+                    <li>$V_2(4, 0)$: Corte de la recta $2x+y=8$ con el eje X.</li>
+                    <li>$V_3(3, 2)$: Intersección de las dos rectas principales ($2x+y=8$ y $x+y=5$).</li>
+                    <li>$V_4(0, 5)$: Corte de la recta $x+y=5$ con el eje Y.</li>
+                </ul>
+            </div>
+        </details>
+    </div>
+
+    <div class="tarea-container">
+        <h2>Tarea 4: Toma de decisiones (Cooperativa Lugo)</h2>
+        
+        <details class="enunciado" open>
+            <summary>📖 Ver Enunciado Completo</summary>
+            <div class="contenido-desplegable">
+                <p>Una cooperativa ganadera en Lugo necesita planificar la compra de forraje para este invierno. Tienen dos proveedores de confianza: el proveedor A vende fardos a 20 € cada uno, y el proveedor B los vende a 30 € cada uno.</p>
+                <p>La cooperativa necesita comprar, como mínimo, 100 fardos en total para asegurar el alimento. Por un acuerdo de fidelidad, deben comprar al menos 40 fardos al proveedor B, pero por cuestiones de espacio en los camiones de reparto, no pueden comprar más de 80 fardos al proveedor A. Además, el presupuesto máximo asignado para esta compra es de 3000 €.</p>
+                <p>a) Llama $x$ a los fardos del proveedor A e $y$ a los del B. Plantea el sistema de inecuaciones que traduce todas las restricciones del problema.</p>
+                <p>b) Comprueba de forma analítica (sin necesidad de representar la gráfica) si la siguiente propuesta de compra es viable: <em>Comprar 50 fardos al proveedor A y 60 fardos al proveedor B</em>. Razona por qué es o no es válida basándote en el modelo matemático.</p>
+            </div>
+        </details>
+
+        <details class="solucion">
+            <summary>✅ Ver Solución Paso a Paso</summary>
+            <div class="contenido-desplegable">
+                <div class="paso">
+                    <p><strong>a) Planteamiento de restricciones:</strong></p>
+                    <ul>
+                        <li>Demanda mínima: $x + y \ge 100$</li>
+                        <li>Fidelidad Proveedor B: $y \ge 40$</li>
+                        <li>Límite Proveedor A: $x \le 80$</li>
+                        <li>Presupuesto máximo: $20x + 30y \le 3000$</li>
+                        <li>(Implícitas de no negatividad: $x \ge 0$)</li>
+                    </ul>
+                </div>
+                <div class="paso">
+                    <p><strong>b) Comprobación para $x = 50$, $y = 60$:</strong></p>
+                    <p>Sustituimos en las inecuaciones:</p>
+                    <ul>
+                        <li>$50 + 60 = 110 \ge 100$ (Se cumple)</li>
+                        <li>$60 \ge 40$ (Se cumple)</li>
+                        <li>$50 \le 80$ (Se cumple)</li>
+                        <li>$20(50) + 30(60) = 1000 + 1800 = 2800 \le 3000$ (Se cumple)</li>
+                    </ul>
+                    <p><strong>Conclusión:</strong> La propuesta es <span class="resaltado">plenamente viable</span>, ya que satisface todas las restricciones espaciales, presupuestarias y nutricionales del modelo.</p>
+                </div>
+            </div>
+        </details>
+    </div>
+
+</body>
+</html>
